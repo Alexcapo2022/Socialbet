@@ -1,7 +1,6 @@
 "use client";
 
 import { Button } from "@/components/ui/Button";
-import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 
 export default function LoginPage() {
@@ -13,11 +12,6 @@ export default function LoginPage() {
 
       <div className="container mx-auto px-4 relative z-10 flex justify-center">
         <div className="w-full max-w-md">
-          {/* Back to Home */}
-          <Link href="/" className="inline-flex items-center gap-2 text-sm text-foreground/50 hover:text-foreground mb-8 transition-colors">
-            <ArrowLeft className="w-4 h-4" /> Volver al Inicio
-          </Link>
-
           {/* Login Card */}
           <div className="glass-card p-8 sm:p-10 rounded-3xl border border-white/5 shadow-2xl bg-card/60 backdrop-blur-xl relative">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 h-1 w-32 bg-gradient-to-r from-transparent via-primary to-transparent opacity-50" />

@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/Button";
-import { ArrowLeft, ShieldCheck, BrainCircuit, Users } from "lucide-react";
+import { ShieldCheck, BrainCircuit, Users } from "lucide-react";
 import Link from "next/link";
 
 export default function RegisterPage() {
@@ -15,10 +15,6 @@ export default function RegisterPage() {
         
         {/* Left Column: Register Form */}
         <div className="w-full max-w-md lg:ml-12">
-          <Link href="/" className="inline-flex items-center gap-2 text-sm text-foreground/50 hover:text-foreground mb-8 transition-colors">
-            <ArrowLeft className="w-4 h-4" /> Volver al Inicio
-          </Link>
-
           <div className="glass-card p-8 sm:p-10 rounded-3xl border border-white/5 shadow-2xl bg-card/60 backdrop-blur-xl relative">
             <div className="absolute top-0 right-1/2 translate-x-1/2 h-1 w-32 bg-gradient-to-r from-transparent via-accent to-transparent opacity-50" />
             
